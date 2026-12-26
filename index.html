@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#24090e" />
+  <title>Ana's Adventure</title>
+  <link rel="preload" href="assets/fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/nunito-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div id="stage">
+    <canvas id="gl"></canvas>
+    <canvas id="ui"></canvas>
+    <div id="rotate">
+      <div class="rotate-phone"></div>
+      <strong>Vira o celular, Ana!</strong>
+      <span>a aventura fica muito maior deitada</span>
+    </div>
+    <div id="boot">
+      <div class="boot-dot"></div>
+      <span>carregando magia...</span>
+    </div>
+  </div>
+  <noscript>Esse jogo precisa de JavaScript ligado.</noscript>
+
+  <!-- Bibliotecas locais (funciona offline) -->
+  <script src="assets/vendor/three.min.js"></script>
+  <script src="assets/vendor/CopyShader.js"></script>
+  <script src="assets/vendor/LuminosityHighPassShader.js"></script>
+  <script src="assets/vendor/EffectComposer.js"></script>
+  <script src="assets/vendor/RenderPass.js"></script>
+  <script src="assets/vendor/ShaderPass.js"></script>
+  <script src="assets/vendor/UnrealBloomPass.js"></script>
+
+  <!-- Núcleo -->
+  <script src="src/core/config.js?v=2.0.1"></script>
+  <script src="src/core/util.js?v=2.0.1"></script>
+  <script src="src/core/copy.js?v=2.0.1"></script>
+  <script src="src/core/store.js?v=2.0.1"></script>
+  <script src="src/core/input.js?v=2.0.1"></script>
+  <script src="src/core/sound.js?v=2.0.1"></script>
+  <script src="src/core/scenes.js?v=2.0.1"></script>
+
+  <!-- Gráficos 3D -->
+  <script src="src/gfx/gfx.js?v=2.0.1"></script>
+  <script src="src/gfx/textures.js?v=2.0.1"></script>
+  <script src="src/gfx/particles.js?v=2.0.1"></script>
+  <script src="src/gfx/harry.js?v=2.0.1"></script>
+  <script src="src/gfx/models.js?v=2.0.1"></script>
+  <script src="src/gfx/models_extra.js?v=2.0.1"></script>
+  <script src="src/gfx/npcs.js?v=2.0.1"></script>
+  <script src="src/gfx/scenery.js?v=2.0.1"></script>
+  <script src="src/gfx/realism.js?v=2.0.1"></script>
+
+  <!-- Interface 2D -->
+  <script src="src/ui/ui.js?v=2.0.1"></script>
+
+  <!-- Cenas -->
+  <script src="src/gfx/city.js?v=2.0.1"></script>
+  <script src="src/scenes/title.js?v=2.0.1"></script>
+  <script src="src/scenes/interlude.js?v=2.0.1"></script>
+  <script src="src/scenes/recife.js?v=2.0.1"></script>
+  <script src="src/gfx/coast.js?v=2.0.1"></script>
+  <script src="src/scenes/maceio.js?v=2.0.1"></script>
+  <script src="src/scenes/brasilia.js?v=2.0.1"></script>
+  <script src="src/scenes/finale.js?v=2.0.1"></script>
+
+  <script src="src/main.js?v=2.0.1"></script>
+</body>
+</html>
